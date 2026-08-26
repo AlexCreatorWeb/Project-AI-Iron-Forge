@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IRON FORGE — Warehouse Gym · Chicago</title>
+  <meta name="description" content="Iron Forge — a no-excuses warehouse gym. 6 training halls, 6000 m² of raw iron. Open 24/7.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Narrow:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">IRON<b>FORGE</b><i></i></a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#about" class="nav__link">Gym</a>
+        <a href="#halls" class="nav__link">Halls</a>
+        <a href="#numbers" class="nav__link">Numbers</a>
+        <a href="#join" class="nav__link">Join</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#join" class="btn btn--primary btn--sm header__cta">Join now</a>
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav class="mobile-menu__links" aria-label="Mobile navigation">
+      <a href="#about">Gym</a>
+      <a href="#halls">Halls</a>
+      <a href="#numbers">Numbers</a>
+      <a href="#join">Join</a>
+    </nav>
+    <p class="mobile-menu__note mono">// CHICAGO · OPEN 24/7 · EST. 2015</p>
+  </div>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="top">
+      <div class="hero__media" aria-hidden="true">
+        <img src="img/about.jpg" alt="" fetchpriority="high"
+             onerror="this.parentElement.classList.add('img-fallback');this.remove()">
+      </div>
+
+      <div class="container hero__inner">
+        <p class="mono mono--orange hero__eyebrow">// WAREHOUSE GYM · CHICAGO · EST. 2015</p>
+
+        <h1 class="hero__title">
+          <span>Forge your</span>
+          <span class="text-outline">limits.</span>
+        </h1>
+
+        <div class="hero__row">
+          <p class="lead">
+            Six halls of raw iron, chalk and sweat. No mirrors for selfies,
+            no shortcuts — just work. Iron Forge is where weak routines come to die.
+          </p>
+          <ul class="hero__meta">
+            <li class="chip chip--hot">Open 24/7</li>
+            <li class="chip">6 000 m²</li>
+            <li class="chip">6 halls</li>
+          </ul>
+        </div>
+
+        <div class="hero__actions">
+          <a href="#join" class="btn btn--primary">Start training</a>
+          <a href="#halls" class="btn btn--outline">Explore halls</a>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="hero__scroll mono">
+          <span>Scroll down</span>
+          <span>41.8781° N / 87.6298° W</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <div class="container about__grid">
+        <div class="about__content reveal">
+          <span class="mono mono--orange">01 / The gym</span>
+          <h2 class="h-xl">Built like<br>a machine</h2>
+          <p>
+            Iron Forge is a converted steel warehouse on the south side of Chicago.
+            Ten years ago it produced metal — today it produces athletes.
+            We kept the bones: concrete floors, exposed beams, iron everywhere.
+          </p>
+          <p>
+            Every hall is purpose-built and coach-supervised. You bring the intent,
+            we provide the arsenal — from competition powerlifting platforms
+            to a full-size boxing ring.
+          </p>
+          <a href="#halls" class="btn btn--outline">See all halls</a>
+        </div>
+
+        <figure class="about__media reveal">
+          <img src="img/about-athlete.jpg" alt="Muscular athlete gripping a loaded barbell" loading="lazy"
+               onerror="this.closest('figure').classList.add('img-fallback');this.remove()">
+          <figcaption class="about__badge chip chip--hot">Forged in hall A</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== NUMBERS / COUNTERS (start on scroll) ===== -->
+    <section class="section" id="numbers">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="mono mono--orange">02 / The numbers</span>
+            <h2 class="h-xl">They don't lie</h2>
+          </div>
+          <p class="mono mono--muted">[ LIVE CLUB STATS / 2025 ]</p>
+        </div>
+
+        <div class="counters">
+          <div class="counter reveal">
+            <strong class="counter__num" data-count="10" data-suffix="+">0</strong>
+            <span class="counter__label mono">Years open</span>
+          </div>
+          <div class="counter reveal">
+            <strong class="counter__num" data-count="4200" data-suffix="+">0</strong>
+            <span class="counter__label mono">Active members</span>
+          </div>
+          <div class="counter reveal">
+            <strong class="counter__num" data-count="6000" data-suffix=" m²">0</strong>
+            <span class="counter__label mono">Training area</span>
+          </div>
+          <div class="counter reveal">
+            <strong class="counter__num" data-count="38">0</strong>
+            <span class="counter__label mono">Coaches on staff</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HALLS (6 cards → 6 pages) ===== -->
+    <section class="section" id="halls">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="mono mono--orange">03 / The halls</span>
+            <h2 class="h-xl">Pick your arena</h2>
+          </div>
+          <p class="mono mono--muted">[ 01 — 06 / EACH HALL = SEPARATE PAGE ]</p>
+        </div>
+
+        <div class="halls-grid">
+
+          <article class="hall-card reveal">
+            <a class="hall-card__media" href="halls/free-weights.html"><img src="img/hall-free-weights.jpg" alt="Free weights hall" loading="lazy"
+              onerror="this.parentElement.classList.add('img-fallback');this.remove()"></a>
+            <div class="hall-card__body">
+              <span class="hall-card__num mono">HALL 01</span>
+              <h3 class="hall-card__title">Free Weights</h3>
+              <p class="hall-card__desc">Racks, platforms and 12 tonnes of plates. Pure strength territory.</p>
+              <div class="hall-card__foot">
+                <span class="mono mono--muted">800 m² · 24 racks</span>
+                <a href="halls/free-weights.html" class="hall-card__link">Enter hall <span class="hall-card__arrow">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="hall-card reveal">
+            <a class="hall-card__media" href="halls/powerlifting.html"><img src="img/hall-powerlifting.jpg" alt="Powerlifting hall" loading="lazy"
+              onerror="this.parentElement.classList.add('img-fallback');this.remove()"></a>
+            <div class="hall-card__body">
+              <span class="hall-card__num mono">HALL 02</span>
+              <h3 class="hall-card__title">Powerlifting</h3>
+              <p class="hall-card__desc">Competition platforms, calibrated bars and coaches who count kilos.</p>
+              <div class="hall-card__foot">
+                <span class="mono mono--muted">600 m² · 6 platforms</span>
+                <a href="halls/powerlifting.html" class="hall-card__link">Enter hall <span class="hall-card__arrow">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="hall-card reveal">
+            <a class="hall-card__media" href="halls/boxing.html"><img src="img/hall-boxing.jpg" alt="Boxing hall" loading="lazy"
+              onerror="this.parentElement.classList.add('img-fallback');this.remove()"></a>
+            <div class="hall-card__body">
+              <span class="hall-card__num mono">HALL 03</span>
+              <h3 class="hall-card__title">Boxing</h3>
+              <p class="hall-card__desc">A full-size ring, 14 bags and footwork drills till your legs give up.</p>
+              <div class="hall-card__foot">
+                <span class="mono mono--muted">550 m² · 1 ring</span>
+                <a href="halls/boxing.html" class="hall-card__link">Enter hall <span class="hall-card__arrow">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="hall-card reveal">
+            <a class="hall-card__media" href="halls/cardio.html"><img src="img/hall-cardio.jpg" alt="Cardio zone" loading="lazy"
+              onerror="this.parentElement.classList.add('img-fallback');this.remove()"></a>
+            <div class="hall-card__body">
+              <span class="hall-card__num mono">HALL 04</span>
+              <h3 class="hall-card__title">Cardio</h3>
+              <p class="hall-card__desc">Treadmills, rowers, assault bikes. Engines are built here.</p>
+              <div class="hall-card__foot">
+                <span class="mono mono--muted">450 m² · 40 units</span>
+                <a href="halls/cardio.html" class="hall-card__link">Enter hall <span class="hall-card__arrow">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="hall-card reveal">
+            <a class="hall-card__media" href="halls/functional.html"><img src="img/hall-functional.jpg" alt="Functional training hall" loading="lazy"
+              onerror="this.parentElement.classList.add('img-fallback');this.remove()"></a>
+            <div class="hall-card__body">
+              <span class="hall-card__num mono">HALL 05</span>
+              <h3 class="hall-card__title">Functional</h3>
+              <p class="hall-card__desc">Ropes, sleds, rigs and open turf. Movement without limits.</p>
+              <div class="hall-card__foot">
+                <span class="mono mono--muted">700 m² · open turf</span>
+                <a href="halls/functional.html" class="hall-card__link">Enter hall <span class="hall-card__arrow">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="hall-card reveal">
+            <a class="hall-card__media" href="halls/recovery.html"><img src="img/hall-recovery.jpg" alt="Recovery zone" loading="lazy"
+              onerror="this.parentElement.classList.add('img-fallback');this.remove()"></a>
+            <div class="hall-card__body">
+              <span class="hall-card__num mono">HALL 06</span>
+              <h3 class="hall-card__title">Recovery</h3>
+              <p class="hall-card__desc">Sauna, ice bath and stretch zone. Growth happens when you rest.</p>
+              <div class="hall-card__foot">
+                <span class="mono mono--muted">300 m² · 38 °C / 4 °C</span>
+                <a href="halls/recovery.html" class="hall-card__link">Enter hall <span class="hall-card__arrow">→</span></a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== JOIN / CTA ===== -->
+    <section class="cta-band" id="join">
+      <div class="container cta-band__inner">
+        <div class="reveal">
+          <span class="mono mono--orange" style="display:block; margin-bottom:16px;">04 / Join the forge</span>
+          <h2 class="h-xl">First workout<br>is on us</h2>
+          <p class="lead">
+            Walk in, train any hall, meet the coaches. No contract pressure.
+            Or call us — a human answers: <a href="tel:+13120000000" class="cta-band__phone mono">+1 (312) 000-00-00</a>
+          </p>
+        </div>
+        <div class="cta-band__actions reveal">
+          <a href="tel:+13120000000" class="btn btn--primary">Claim free session</a>
+          <a href="#top" class="btn btn--outline">Book a tour</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="logo">IRON<b>FORGE</b><i></i></a>
+          <p class="footer__blurb">A warehouse gym for people who do not negotiate with themselves. Since 2015.</p>
+        </div>
+
+        <nav aria-label="Footer navigation">
+          <h3 class="footer__title mono">Menu</h3>
+          <ul class="footer__list">
+            <li><a href="#about">Gym</a></li>
+            <li><a href="#halls">Halls</a></li>
+            <li><a href="#numbers">Numbers</a></li>
+            <li><a href="#join">Join</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Halls">
+          <h3 class="footer__title mono">Halls</h3>
+          <ul class="footer__list">
+            <li><a href="halls/free-weights.html">01 · Free weights</a></li>
+            <li><a href="halls/powerlifting.html">02 · Powerlifting</a></li>
+            <li><a href="halls/boxing.html">03 · Boxing</a></li>
+            <li><a href="halls/cardio.html">04 · Cardio</a></li>
+            <li><a href="halls/functional.html">05 · Functional</a></li>
+            <li><a href="halls/recovery.html">06 · Recovery</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h3 class="footer__title mono">Contacts</h3>
+          <ul class="footer__contacts">
+            <li><span class="mono mono--muted">Address</span> 47 S Iron Ave, Chicago, IL</li>
+            <li><span class="mono mono--muted">Phone</span> <a href="tel:+13120000000">+1 (312) 000-00-00</a></li>
+            <li><span class="mono mono--muted">Hours</span> Open 24 / 7</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom mono">
+        <span>© <span data-year>2025</span> IRON FORGE · ALL RIGHTS RESERVED</span>
+        <span>NO EXCUSES / TRAIN HARD</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

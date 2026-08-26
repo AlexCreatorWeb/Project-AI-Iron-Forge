@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cardio — Hall 04 · IRON FORGE</title>
+  <meta name="description" content="Forty machines with individual screens and heart-rate sync. Long, slow or all-out - your call.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Narrow:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="../index.html" class="logo">IRON<b>FORGE</b><i></i></a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="../index.html#about" class="nav__link">Gym</a>
+        <a href="../index.html#halls" class="nav__link">Halls</a>
+        <a href="../index.html#numbers" class="nav__link">Numbers</a>
+        <a href="../index.html#join" class="nav__link">Join</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="../index.html#join" class="btn btn--primary btn--sm header__cta">Join now</a>
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav class="mobile-menu__links" aria-label="Mobile navigation">
+      <a href="../index.html#about">Gym</a>
+      <a href="../index.html#halls">Halls</a>
+      <a href="../index.html#numbers">Numbers</a>
+      <a href="../index.html#join">Join</a>
+    </nav>
+    <p class="mobile-menu__note mono">// CHICAGO · OPEN 24/7 · EST. 2015</p>
+  </div>
+
+  <main>
+    <div class="container">
+
+      <!-- ===== BREADCRUMBS ===== -->
+      <nav class="breadcrumbs mono" aria-label="Breadcrumb">
+        <a href="../index.html">Index</a> <span class="sep">/</span>
+        <a href="../index.html#halls">Halls</a> <span class="sep">/</span>
+        <span>Hall 04 — Cardio</span>
+      </nav>
+
+      <!-- ===== HERO ===== -->
+      <section class="hall-hero">
+        <div class="hall-hero__content reveal visible">
+          <p class="mono mono--orange" style="margin-bottom:24px;">// HALL 04 · Build the engine.</p>
+          <h1 class="hall-hero__title">Cardio</h1>
+          <p class="lead hall-hero__lead">Forty machines with individual screens and heart-rate sync. Long, slow or all-out - your call.</p>
+          <ul class="hero__meta">
+            <li class="chip chip--hot">Open 24/7</li>
+            <li class="chip">Coach on floor</li>
+            <li class="chip">Hall 04 / 06</li>
+          </ul>
+        </div>
+        <figure class="hall-hero__media">
+          <img src="../img/hall-cardio.jpg" alt="Runner on a treadmill in a dark gym" fetchpriority="high"
+               onerror="this.closest('figure').classList.add('img-fallback');this.remove()">
+        </figure>
+      </section>
+
+      <!-- ===== META STRIP ===== -->
+      <section class="meta-strip" aria-label="Key numbers">
+        <div class="meta-strip__cell"><span class="mono mono--muted">Area</span><b>450 m2</b></div>
+        <div class="meta-strip__cell"><span class="mono mono--muted">Machines</span><b>40 units</b></div>
+        <div class="meta-strip__cell"><span class="mono mono--muted">Air renewal</span><b>6x / hour</b></div>
+        <div class="meta-strip__cell"><span class="mono mono--muted">Screens</span><b>individual</b></div>
+      </section>
+
+      <!-- ===== DESCRIPTION + SPEC SHEET ===== -->
+      <section class="section hall-section">
+        <div class="two-col">
+          <div class="reveal">
+            <span class="mono mono--orange" style="display:block;margin-bottom:24px;">A / About the hall</span>
+            <h2 class="h-md" style="margin-bottom:24px;">What happens here</h2>
+            <p>Treadmills, air bikes, rowers, ski ergs and steppers - everything can be networked into a single leaderboard if you want company, or fully offline if you don't.</p><p>Ventilation runs at six full air renewals per hour, so intervals stay bearable even at rush hour. Towel service included.</p>
+          </div>
+          <div class="reveal">
+            <span class="mono mono--orange" style="display:block;margin-bottom:24px;">B / Spec sheet</span>
+            <dl class="spec-list">
+              <div class="spec-list__row"><dt>Treadmills</dt><dd>16 pcs</dd></div>
+              <div class="spec-list__row"><dt>Air bikes</dt><dd>8 pcs</dd></div>
+              <div class="spec-list__row"><dt>Rowers</dt><dd>8 pcs</dd></div>
+              <div class="spec-list__row"><dt>Ski ergs</dt><dd>4 pcs</dd></div>
+              <div class="spec-list__row"><dt>Steppers</dt><dd>4 pcs</dd></div>
+              <div class="spec-list__row"><dt>HR monitors</dt><dd>chest strap sync</dd></div>
+              <div class="spec-list__row"><dt>Leaderboard mode</dt><dd>opt-in</dd></div>
+              <div class="spec-list__row"><dt>Towels</dt><dd>included</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== FEATURES + GALLERY ===== -->
+      <section class="section">
+        <div class="two-col">
+          <div class="reveal">
+            <span class="mono mono--orange" style="display:block;margin-bottom:24px;">C / House rules &amp; perks</span>
+            <h2 class="h-md" style="margin-bottom:24px;">Included</h2>
+            <ul class="feature-list">
+              <li>Heart-rate guided training zones</li>
+              <li>Interval programs preloaded</li>
+              <li>Quiet zone before 08:00</li>
+              <li>Towel service included</li>
+            </ul>
+          </div>
+          <div class="reveal">
+            <span class="mono mono--orange" style="display:block;margin-bottom:24px;">D / On the floor</span>
+            <div class="gallery">
+              <figure><img src="../img/g-row.jpg" alt="Rowing fleet · morning shift" loading="lazy" onerror="this.closest('figure').classList.add('img-fallback');this.remove()"><figcaption class="mono">Rowing fleet · morning shift</figcaption></figure>
+              <figure><img src="../img/g-run.jpg" alt="Zone 2 · outdoor option" loading="lazy" onerror="this.closest('figure').classList.add('img-fallback');this.remove()"><figcaption class="mono">Zone 2 · outdoor option</figcaption></figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== PRICES ===== -->
+      <section class="section">
+        <span class="mono mono--orange" style="display:block;margin-bottom:24px;">E / Rates for hall 04</span>
+        <div class="price-strip reveal">
+          <div class="price-cell">
+            <span class="mono mono--muted">Day pass</span>
+            <strong class="price-cell__value">$15</strong>
+            <p class="price-cell__note">One hall + locker</p>
+          </div>
+          <div class="price-cell price-cell--hot">
+            <span class="chip chip--hot">Popular</span>
+            <strong class="price-cell__value">$49<small> / MO</small></strong>
+            <p class="price-cell__note">All halls, 24/7 access</p>
+          </div>
+          <div class="price-cell">
+            <span class="mono mono--muted">Annual</span>
+            <strong class="price-cell__value">$490<small> / YR</small></strong>
+            <p class="price-cell__note">2 months free</p>
+          </div>
+        </div>
+
+        <p class="mono mono--muted" style="margin-top:16px;">* All cardio units are first-come, no booking required.</p>
+
+        <div class="hall-actions">
+          <a href="../index.html#join" class="btn btn--primary">Start training</a>
+          <a href="../index.html#join" class="btn btn--outline">Book a tour</a>
+        </div>
+      </section>
+
+      <!-- ===== PREV / NEXT PAGER ===== -->
+      <nav class="pager mono" aria-label="Hall navigation">
+        <a href="boxing.html" class="pager__link"><span class="arrow">&larr; Prev</span><b>Hall 03 · Boxing</b></a>
+        <a href="functional.html" class="pager__link"><span class="arrow">Next &rarr;</span><b>Hall 05 · Functional</b></a>
+      </nav>
+
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="../index.html" class="logo">IRON<b>FORGE</b><i></i></a>
+          <p class="footer__blurb">A warehouse gym for people who do not negotiate with themselves. Since 2015.</p>
+        </div>
+
+        <nav aria-label="Footer navigation">
+          <h3 class="footer__title mono">Menu</h3>
+          <ul class="footer__list">
+            <li><a href="../index.html#about">Gym</a></li>
+            <li><a href="../index.html#halls">Halls</a></li>
+            <li><a href="../index.html#numbers">Numbers</a></li>
+            <li><a href="../index.html#join">Join</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Halls">
+          <h3 class="footer__title mono">Halls</h3>
+          <ul class="footer__list">
+            <li><a href="free-weights.html">01 &middot; Free Weights</a></li>
+            <li><a href="powerlifting.html">02 &middot; Powerlifting</a></li>
+            <li><a href="boxing.html">03 &middot; Boxing</a></li>
+            <li><a href="cardio.html" aria-current="page">04 &middot; Cardio</a></li>
+            <li><a href="functional.html">05 &middot; Functional</a></li>
+            <li><a href="recovery.html">06 &middot; Recovery</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h3 class="footer__title mono">Contacts</h3>
+          <ul class="footer__contacts">
+            <li><span class="mono mono--muted">Address</span> 47 S Iron Ave, Chicago, IL</li>
+            <li><span class="mono mono--muted">Phone</span> <a href="tel:+13120000000">+1 (312) 000-00-00</a></li>
+            <li><span class="mono mono--muted">Hours</span> Open 24 / 7</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom mono">
+        <span>© <span data-year>2025</span> IRON FORGE · ALL RIGHTS RESERVED</span>
+        <span>NO EXCUSES / TRAIN HARD</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
